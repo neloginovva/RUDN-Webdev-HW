@@ -1,0 +1,43 @@
+.footer {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    width: 100%;
+    background: linear-gradient(90deg, #020817, #0b1a3a);
+    color: white;
+    padding: 40px 0;
+}
+
+
+.container {
+    max-width: 1180px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.links {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 20px;
+    font-size: 12px;
+}
+
+
+.links a {
+    color: white;
+    text-decoration: none;
+    opacity: 0.8;
+    transition: 0.2s;
+}
+
+.links a:hover {
+    opacity: 1;
+}
+
+
+.copy {
+    font-size: 11px;
+    opacity: 0.6;
+    text-align: center;
+}

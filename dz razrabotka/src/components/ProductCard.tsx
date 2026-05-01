@@ -21,16 +21,36 @@ export const ProductCard = ({ name, desc, price, image }: Props) => {
         <h3>{price} ₽/шт</h3>
 
         {count === 0 ? (
-          <button className={styles.button} onClick={() => setCount(1)}>
+          <button
+            className={styles.button}
+            onClick={() => setCount(1)}
+          >
             Заказать
           </button>
         ) : (
-          <div>
-            <button onClick={() => setCount(count - 1)}>-</button>
-            <span>{count}</span>
-            <button onClick={() => setCount(count + 1)}>+</button>
-            <p>Итого: {count * price} ₽</p>
-          </div>
+          <>
+            <div className={styles.counter}>
+              <button
+                className={styles.counterBtn}
+                onClick={() => setCount(Math.max(0, count - 1))}
+              >
+                −
+              </button>
+
+              <span className={styles.counterValue}>{count}</span>
+
+              <button
+                className={styles.counterBtn}
+                onClick={() => setCount(count + 1)}
+              >
+                +
+              </button>
+            </div>
+
+            <p className={styles.total}>
+              Итого: {count * price} ₽
+            </p>
+          </>
         )}
       </div>
     </div>
