@@ -1,8 +1,5 @@
 import styles from './Gallery.module.css';
 
-<div className={styles.body2}>
-  <div className={styles.сетка2}></div>
-</div>
 const images = [
   'photo.png',
   'photo-1.png',
@@ -17,18 +14,18 @@ const images = [
 
 export const Gallery = () => {
   return (
-    <div className="body2">
-      <div className="наз2">
+    <div className={styles.body2}>
+      <div className={styles.naz2}>
         <h1>Сделали более 3.000 заказов за 2 года</h1>
       </div>
 
-      <div className="подзаголовок">
+      <div className={styles.podzagolovok}>
         <h3>Посмотрите фото реальных заказов из нашего instagram</h3>
       </div>
 
-      <div className="сетка2">
+      <div className={styles.setka2}>
         {images.map((img, i) => (
-          <div className="кеекс2" key={i}>
+          <div key={i}>
             <img src={`/assets/${img}`} />
           </div>
         ))}

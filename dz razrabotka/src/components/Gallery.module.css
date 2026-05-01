@@ -1,4 +1,5 @@
 .body2 {
+    background-color: cadetblue;
     color: #2E363E;
     font-family: Montserrat;
     background-position: center;
@@ -9,25 +10,25 @@
     align-items: center;
 }
 
-.наз2 {
+.naz2 {
     padding: 0px 50px;
 }
 
-.наз2 h1 {
+.naz2 h1 {
     font-weight: 500;
     text-align: center;
     margin-bottom: 0px;
     font-size: 48px;
 }
 
-.подзаголовок h3 {
+.podzagolovok h3 {
     font-weight: 500;
     text-align: center;
     margin-bottom: 40px;
     font-size: 24px;
 }
 
-.сетка2 {
+.setka2 {
     display: grid;
     grid-template-columns: repeat(3, 1fr); 
     gap: 10px; 

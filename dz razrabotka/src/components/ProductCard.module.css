@@ -1,4 +1,4 @@
-.торт {
+.card {
     background: transparent;
     padding: 0px;
     border: 1px solid #d8f24305;
@@ -7,21 +7,22 @@
     height: 582px;
 }
 
-.торт img {
+.card img {
     width: 100%;
     height: 245px;
     object-fit: cover;
     border-radius: 5px;
 }
 
-.описание {
+.content {
     padding: 0 44px; 
     display: flex;
     flex-direction: column;
     gap: 5px; 
 }
 
-.кнопка {
+.button {
+    background: #021a1cfb; 
     display: inline-block;
     width: 163px;
     height: 68px;
@@ -38,8 +39,8 @@
     line-height: 68px; 
 }
 
-.кнопка:hover {
-    background: #2e363e; 
+.button:hover {
+    background: #021a1cfb; 
     color: white; 
     transform: scale(1.03);
 }
