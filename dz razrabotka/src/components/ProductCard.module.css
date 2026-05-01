@@ -1,0 +1,45 @@
+.торт {
+    background: transparent;
+    padding: 0px;
+    border: 1px solid #d8f24305;
+    border-radius: 10px;
+    width: 380px;
+    height: 582px;
+}
+
+.торт img {
+    width: 100%;
+    height: 245px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.описание {
+    padding: 0 44px; 
+    display: flex;
+    flex-direction: column;
+    gap: 5px; 
+}
+
+.кнопка {
+    display: inline-block;
+    width: 163px;
+    height: 68px;
+    background: #FED84C;
+    color: #2E363E;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease; 
+    font-family: 'Montserrat'; 
+    font-size: 18px; 
+    font-weight: 500; 
+    text-align: center;
+    line-height: 68px; 
+}
+
+.кнопка:hover {
+    background: #2e363e; 
+    color: white; 
+    transform: scale(1.03);
+}

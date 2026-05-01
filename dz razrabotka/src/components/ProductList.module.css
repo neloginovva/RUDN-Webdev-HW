@@ -1,0 +1,28 @@
+.как {
+    display: flex;
+    flex-direction: column; 
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.наз1 {
+    padding: 50px 20px;
+}
+
+.наз1 h1 {
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 45px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.сетка {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px; 
+    max-width: 1180px;
+}
